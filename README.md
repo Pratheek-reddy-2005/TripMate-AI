@@ -7,7 +7,6 @@ Key ideas:
 - Supervisor agent to manage complex workflows
 - Input guardrails to validate user requests
 - Human-in-the-loop approval for generated plans
-
 Contents
 - `app.py`: FastAPI web frontend and API endpoints
 - `backend.py`: core agent orchestration / travel-planner logic
